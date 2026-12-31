@@ -11,12 +11,14 @@ https://store.steampowered.com/app/3441280
 詳細は[こちら](./Optimizer/README.md)に書いてます。  
 
 # 導入方法
-[releases](https://github.com/yu-ituki/Mod_TheGreenening/releases) から zip をダウンロードして適当なフォルダに展開し、ゲームを終了した状態で `Apply.bat` を実行してください。  
+[releases](https://github.com/yu-ituki/Mod_TheGreenening/releases) から zip をダウンロードして適当なフォルダに展開し、  
+ゲームを終了した状態で `Apply.bat` を実行してください。  
 自動で見つからない場合はゲームフォルダを `Apply.bat` にドラッグ＆ドロップしてください。  
-（パッチャーの exe はたまにウイルスチェッカーに引っかかるっぽいので何かあったら気にせず除外設定してください）  
+（パッチャーの exe はたまにウイルスチェッカーに引っかかるっぽいので、何かあったら気にせず除外設定してください）  
 
 基本的にはそれだけで動作します。  
-元に戻したいときは `Restore.bat` を実行するか、Steam の「ゲームファイルの整合性を確認」を使ってください。  
+元に戻したいときは `Restore.bat` を実行するか、  
+Steam の「ゲームファイルの整合性を確認」を使ってください。  
 
 # 各Modのビルド手順
 ## 開発環境
