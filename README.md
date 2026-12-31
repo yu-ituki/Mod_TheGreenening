@@ -12,7 +12,7 @@ https://store.steampowered.com/app/3441280
 
 # 導入方法
 [releases](https://github.com/yu-ituki/Mod_TheGreenening/releases) から zip をダウンロードして適当なフォルダに展開し、ゲームを終了した状態で `Apply.bat` を実行してください。  
-（自動で見つからない場合はゲームフォルダを `Apply.bat` にドラッグ＆ドロップ）  
+自動で見つからない場合はゲームフォルダを `Apply.bat` にドラッグ＆ドロップしてください。  
 （パッチャーの exe はたまにウイルスチェッカーに引っかかるっぽいので何かあったら気にせず除外設定してください）  
 
 基本的にはそれだけで動作します。  
