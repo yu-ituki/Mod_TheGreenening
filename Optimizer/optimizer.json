@@ -1,0 +1,32 @@
+{
+  "Enabled": true,
+  "Diagnostics": false,
+
+  "ForceDisableVsync": false,
+  "ForceMaxFps": 0,
+
+  "DisableVolumetricFog": true,
+  "DisableSsao": true,
+  "DisableSsil": true,
+  "DisableSdfgi": true,
+  "DisableSsr": true,
+  "DisableGlow": true,
+  "DisableTaa": true,
+  "MaxMsaa": 0,
+  "MaxShadowSize": 2048,
+  "MaxShadowFilter": 2,
+  "DisableShadows": false,
+  "DisableBlurVignette": true,
+  "DisableGodRays": true,
+  "DisableCookieLight": true,
+
+  "FixSilhouetteSpam": true,
+  "FastGroundTextureUpdate": true,
+  "GroundTextureUpdateIntervalFrames": 2,
+  "ThrottleUiUpdates": true,
+  "UpgradeScreenUpdateIntervalFrames": 6,
+  "GardenUiUpdateIntervalFrames": 4,
+  "CacheFogUvInverse": true,
+  "MaxHitGroundEffectsPerFrame": 4,
+  "MaxSmallResourceNumbersPerFrame": 6
+}

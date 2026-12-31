@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <AssemblyName>TheGreenening.Optimizer</AssemblyName>
+    <RootNamespace>TheGreenening.Optimizer</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/src/Mod</PathMap>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <GameDataDir Condition="'$(GameDataDir)' == ''">$(THE_GREENENING_DATA_DIR)</GameDataDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDataDir)\System.Private.CoreLib.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\System.Runtime.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\System.Collections.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\System.Linq.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\System.Text.Json.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\System.Console.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\netstandard.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\GodotSharp.dll" Private="false" />
+    <Reference Include="$(GameDataDir)\The Greenening.dll" Private="false" />
+  </ItemGroup>
+</Project>
